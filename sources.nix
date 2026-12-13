@@ -1,19 +1,19 @@
 {
   # std:rolling-begin
-  version = "cachyos-11.0-20261015-slr";
+  version = "cachyos-11.0-20261203-slr";
   # std:variants-begin
   variants = {
     arm64 = {
-      url = "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-arm64.tar.xz";
-      hash = "sha256-xV683d43wjkDyERXknf4yDzQbWVlD3w+Wo4H6AxeIis=";
+      url = "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-arm64.tar.xz";
+      hash = "sha256-Mwi4hHaMpdaJRsZXNdJEaBqg66mL/gGd9ugymWk8iUI=";
     };
     x86_64 = {
-      url = "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64.tar.xz";
-      hash = "sha256-Vb1AvDQLIpgxr3ABPMstM3DFRN1tfUD+6OnhQirMnAQ=";
+      url = "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64.tar.xz";
+      hash = "sha256-e+Kp7hejh741imop5Sc4I45NuVIye4tKWZnrMzfeXSQ=";
     };
     x86_64_v3 = {
-      url = "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64_v3.tar.xz";
-      hash = "sha256-USZ7wVV069xmGJdtyg6b/pdv7qqLkUkSZEyHiiVIs1o=";
+      url = "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64_v3.tar.xz";
+      hash = "sha256-NvZqYRqNwcvPDdwfevQrm7tbOT4LxIO/9zAM8T+abro=";
     };
   };
   # std:variants-end
