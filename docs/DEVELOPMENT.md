@@ -47,12 +47,12 @@ and the assets of each. The daily updater moves it, with its settings in
 
 ### A new variant
 
-A new upstream variant (a future `x86_64_v4`, say) is discovered automatically.
-The daily updater enumerates the release's assets and regenerates the variant
-set from whatever CachyOS ships.
+The daily updater reads the names of a release's assets and writes each variant
+it recognises to [sources.nix](../sources.nix). A variant there is not a package
+yet.
 
-The variant then needs one entry in `tokens` in [flake.nix](../flake.nix). The
-entry says which system it runs on (`system`), what the attribute name ends in
+It becomes one with an entry in `tokens` in [flake.nix](../flake.nix). The entry
+says which system it runs on (`system`), what the attribute name ends in
 (`suffix`) and which word the dropdown shows for it (`qualifier`).
 
 ### A new major

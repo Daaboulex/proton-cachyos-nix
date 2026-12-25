@@ -49,7 +49,7 @@ programs.steam.extraCompatPackages = [
 
 ## Which package to take
 
-Every variant upstream publishes is packaged.
+These are the builds the flake offers. An upstream release can hold more.
 
 | Package | What it is | Systems |
 |---|---|---|
@@ -94,8 +94,8 @@ outgoing line as a channel, so no channel vanishes.
   line has no arm64 build.
 - A package works only through `programs.steam.extraCompatPackages`. Its `out`
   output is a stub, and Steam reads the `steamcompattool` output.
-- A variant upstream adds later is found by the updater, but it is not offered
-  until someone names it in [flake.nix](flake.nix).
+- A build that upstream publishes is offered only once [flake.nix](flake.nix)
+  names its variant.
 
 ## More
 
