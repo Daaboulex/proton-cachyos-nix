@@ -7,6 +7,12 @@ same way nixpkgs packages `proton-ge-bin`. It is for anyone who wants
 Proton-CachyOS in Steam's Compatibility dropdown from their own configuration,
 with no runner-manager app.
 
+nixpkgs carries Proton-CachyOS too, as `proton-cachyos-bin`: one release, as the
+x86_64 and the arm64 build. This flake adds the x86-64-v3 build, the x86_64
+builds on aarch64 for an x86 Steam client under FEX, and a channel for each
+major line. It follows upstream's releases daily, for anyone who wants a new
+release without waiting for nixpkgs.
+
 There are packages for `x86_64-linux` and `aarch64-linux`. The checks of this
 repository build every tool and read the name it gives Steam. None of them
 starts Steam or runs a game.
