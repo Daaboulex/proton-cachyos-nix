@@ -13,10 +13,6 @@
     "sourceFile": "sources.nix",
     "assetPrefix": "proton-"
   },
-  "verify": {
-    "binary": null,
-    "check": "eval"
-  },
   "description": "Proton-CachyOS packaged for NixOS - prebuilt Steam compatibility tool, rolling latest plus pinned channels",
   "topics": [
     "nix",
